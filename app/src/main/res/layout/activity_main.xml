@@ -9,7 +9,8 @@
         android:id="@+id/etNome"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Nome do cliente" />
+        android:hint="Nome do cliente"
+        android:layout_marginTop="20dp"/>
 
     <EditText
         android:id="@+id/etTelefone"
@@ -29,6 +30,6 @@
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"
-        android:marginMarginTop="16dp" />
+        android:layout_marginTop="16dp" />
 
 </LinearLayout>
